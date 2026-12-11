@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Lora:ital,wght@0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --fond:#f8f3ec; --carte:#ffffff; --sable:#efe6da; --brique:#8b3b22; --brique-f:#6e2c18;
@@ -186,6 +186,33 @@ p+p{margin-top:10px}
 .tab.vtc td:first-child{text-align:left;padding-right:4px}
 .tab.vtc .groupe td{font-size:13.5px}
 .tab.vtc .groupe small{display:block;font:400 11.5px Poppins;color:var(--doux)}
+/* Lola NT : reprend sa grille de tarifs */
+.lola{position:relative;background:#fbf7f2;border:1px solid #e3d3bf;outline:1px solid #e3d3bf;outline-offset:-7px;border-radius:6px;padding:28px 20px 22px;margin-top:16px;color:#2f2a26;font-family:"Cormorant Garamond",Georgia,serif;font-size:17px;line-height:1.35}
+.lola .deco{position:absolute;top:16px;color:#c9a46c;font-size:24px}
+.lola .deco.g{left:18px}.lola .deco.d{right:18px}
+.lola .titre{font:400 48px/1.1 "Great Vibes",cursive;color:#b08d5b;text-align:center}
+.lola .sous{font:600 11px Poppins;letter-spacing:.28em;text-transform:uppercase;color:#6d5a44;text-align:center;margin-top:6px}
+.lola .filet{display:flex;align-items:center;gap:10px;justify-content:center;color:#c9a46c;margin:10px 0 6px;font-size:13px}
+.lola .filet span{width:70px;height:1px;background:#d9c3a3}
+.lola h5{display:flex;align-items:center;gap:10px;font:600 13px "Cormorant Garamond",serif;letter-spacing:.22em;text-transform:uppercase;color:#8a6a45;margin:20px 0 6px}
+.lola h5::after{content:"";flex:1;height:1px;background:#e3d3bf}
+.lola .l{display:flex;align-items:baseline;gap:6px;margin:7px 0}
+.lola .l .t{flex:0 1 auto}
+.lola .l .d{flex:1 1 18px;min-width:18px;border-bottom:1px dotted #c9b8a6;transform:translateY(-4px)}
+.lola .l .p{white-space:nowrap;color:#8b3a62;font-weight:600}
+.lola .l .pre{font-style:italic;font-weight:400;color:#2f2a26}
+.lola .note{font-style:italic;font-size:14.5px;color:#5a4e44;margin:4px 0}
+.lola em{font-size:14.5px;color:#5a4e44}
+.lola .cond{border:1px dotted #d9c3a3;border-radius:10px;text-align:center;padding:14px 12px;margin-top:20px;background:#fdfaf6}
+.lola .cond h6{font:600 13px "Cormorant Garamond",serif;letter-spacing:.24em;text-transform:uppercase;color:#8a6a45;margin-bottom:8px}
+.lola .cond p{margin:4px 0;font-size:16px}
+.lola .cond b{color:#8b3a62;font-weight:500}
+.lola .pied{border-top:1px solid #e3d3bf;margin-top:22px;padding-top:14px;font-size:15px;line-height:1.45}
+.lola .pied .qui{font:600 11px Poppins;letter-spacing:.18em;text-transform:uppercase;color:#8a6a45;margin-bottom:4px}
+.lola .pied a{color:#2f2a26;text-decoration:none}
+.lola .sign{font:400 30px "Great Vibes",cursive;color:#b08d5b;text-align:right;margin-top:4px}
+.lola .actions{margin-top:10px}
+.lola details{font-family:Poppins,sans-serif;font-size:15px}
 /* Avant de partir */
 .coche{list-style:none}
 .coche label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--trait);cursor:pointer}
@@ -1186,47 +1213,54 @@ footer b{display:block;font:italic 500 20px Lora,serif;color:var(--brique-f);mar
   </section>
 
   <section id="lola">
-    <div class="part" style="background:#fbf6f3">
-      <div class="corps">
-        <div class="sur">Partenaire beauté</div>
-        <h2>Lola NT</h2>
-        <span class="etiq">Maquilleuse professionnelle · mariée &amp; invitées · Toulouse</span>
-        <p style="margin-top:8px">Lola se déplace à la Bastide le jour de votre mariage pour maquiller la mariée, le marié et les invitées. Les essais ont lieu chez elle, à Toulouse.</p>
-        <h4>Forfait mariée</h4>
-        <table class="tab"><tbody>
-            <tr><td>1 essai + maquillage le jour J</td><td>285 €</td></tr>
-            <tr><td>2 essais + maquillage le jour J</td><td>385 €</td></tr>
-            <tr><td>Maquillage supplémentaire de la mariée<small>mairie ou mariage sur deux jours</small></td><td>95 €</td></tr>
-            <tr><td>Essai supplémentaire</td><td>140 €</td></tr>
-            <tr><td>Trousse de retouche<small>modifiable selon vos envies</small></td><td>dès 55 €</td></tr>
-        </tbody></table>
-        <h4>Marié</h4>
-        <table class="tab"><tbody>
-            <tr><td>Maquillage du marié le jour J<small>léger et très naturel : imperfections corrigées, cernes estompés, peau matifiée pour les photos</small></td><td>30 €</td></tr>
-        </tbody></table>
-        <h4>Invitées</h4>
-        <table class="tab"><tbody>
-            <tr><td>Maquillage invitée</td><td>75 €</td></tr>
-            <tr><td>Essai invitée</td><td>75 €</td></tr>
-            <tr><td>Maquillage ado (plus de 10 ans)</td><td>35 €</td></tr>
-            <tr><td>Maquillage enfant (moins de 10 ans)</td><td>5 €</td></tr>
-        </tbody></table>
-        <p class="intro" style="font-size:12.5px;margin-top:6px">Petites paillettes, blush et gloss offerts lorsque des invitées sont maquillées.</p>
-        <h4>Regard envoûtant &amp; cours</h4>
-        <table class="tab"><tbody>
-            <tr><td>Frange de faux cils<small>que vous gardez</small></td><td>25 €</td></tr>
-            <tr><td>Cils à cils, effet naturel</td><td>15 €</td></tr>
-            <tr><td>Cours de maquillage de la mariée<small>toutes ses astuces pour vous maquiller vous-même le jour J</small></td><td>200 €</td></tr>
-        </tbody></table>
-        <div class="carte sable" style="margin-top:14px"><span class="etiq">Conditions</span>
-          <ul class="liste" style="font-size:13.5px"><li>Samedi de mai à octobre : minimum 2 invitées (6 à 7 au-delà de 45 min de route)</li><li>En semaine ou de novembre à avril : déplacement même pour la mariée seule</li><li>Frais kilométriques : 0,60 €/km au départ de Toulouse</li></ul></div>
-        <details class="carte" style="margin-top:6px"><summary style="cursor:pointer;font-weight:500">🇬🇧 English version · Wedding rates</summary>
-          <p class="intro" style="font-size:13px;margin-top:6px">Tap the image to enlarge it.</p>
-          <a href="img/lola-tarifs-en.jpg" target="_blank"><img src="img/lola-tarifs-en.jpg" alt="Lola NT, professional makeup artist: wedding rates in English" loading="lazy" style="width:100%;border-radius:10px;margin-top:8px"></a>
-        </details>
+    <div class="lola">
+      <div class="deco g">✿</div><div class="deco d">♥</div>
+      <div class="titre">Tarifs Mariage</div>
+      <div class="sous">Lola NT · Maquilleuse professionnelle</div>
+      <div class="filet"><span></span>♥<span></span></div>
+<h5>Forfait maquillage de la mariée</h5>
+<div class="l"><span class="t">Prestation 1 essai + maquillage de la mariée le jour J</span><span class="d"></span><span class="p">285 €</span></div>
+<div class="l"><span class="t">Prestation 2 essais + maquillage de la mariée le jour J</span><span class="d"></span><span class="p">385 €</span></div>
+<div class="l"><span class="t">Maquillage supplémentaire de la mariée (mairie ou mariage sur deux jours)</span><span class="d"></span><span class="p">95 €</span></div>
+<div class="l"><span class="t">Maquillage mariée d'essai supplémentaire</span><span class="d"></span><span class="p">140 €</span></div>
+<div class="l"><span class="t">Trousse de retouche de la mariée <em>(modifiable selon vos envies)</em></span><span class="d"></span><span class="p"><i class="pre">à partir de</i> 55 €</span></div>
+<h5>Forfait maquillage du marié</h5>
+<p class="note">Un maquillage léger et très naturel : correction des imperfections, cernes estompés, peau matifiée pour les photos.</p>
+<div class="l"><span class="t">Maquillage marié le jour J</span><span class="d"></span><span class="p">30 €</span></div>
+<h5>Cours de maquillage de la mariée</h5>
+<div class="l"><span class="t">Vous désirez réaliser vous-même votre maquillage le jour J ? Venez suivre un cours avec moi : je vous donnerai toutes mes astuces et nous pourrons même aller acheter vos produits en boutique ensemble.</span><span class="d"></span><span class="p">200 €</span></div>
+<h5>Regard envoûtant</h5>
+<div class="l"><span class="t">Frange de faux cils selon votre envie (que vous garderez pour vous)</span><span class="d"></span><span class="p">25 €</span></div>
+<div class="l"><span class="t">Cils à cils pour un effet naturel</span><span class="d"></span><span class="p">15 €</span></div>
+<h5>Prestations invitée</h5>
+<div class="l"><span class="t">Maquillage invitée</span><span class="d"></span><span class="p">75 €</span></div>
+<div class="l"><span class="t">Maquillage ado (+ de 10 ans)</span><span class="d"></span><span class="p">35 €</span></div>
+<div class="l"><span class="t">Essai invitée</span><span class="d"></span><span class="p">75 €</span></div>
+<div class="l"><span class="t">Maquillage enfant (moins de 10 ans)</span><span class="d"></span><span class="p">5 €</span></div>
+<p class="note">Petites paillettes, blush et gloss offerts lorsque des invitées sont maquillées.</p>
+      <div class="cond">
+        <h6>Conditions</h6>
+        <p>Le <b>samedi en saison</b> (mai à octobre) : minimum de <b>2 invitées</b>.</p>
+        <p>Le samedi en saison, à plus de <b>45 min de route</b> : minimum de <b>6 à 7 invitées</b>.</p>
+        <p><b>En semaine ou hors saison</b> (nov. à avril) : je me déplace même pour la mariée seule.</p>
+        <p>Les <b>essais</b> ont lieu à mon adresse.</p>
+        <p>Frais kilométriques : <b>0,60 € / km</b>, au départ de Gonin, 31400 Toulouse.</p>
+      </div>
+      <div class="pied">
+        <div class="qui">Lola Nieto · Lola NT maquilleuse professionnelle</div>
+        <div>4 rue Raymond Delmotte, 31400 Toulouse</div>
+        <div><a href="tel:+33677775366">06 77 77 53 66</a> · <a href="mailto:lolanieto4@gmail.com">lolanieto4@gmail.com</a></div>
+        <div>SIRET 880 345 574 00011</div>
+        <div class="sign">By Lola Nt</div>
+      </div>
+      <div class="actions">
         <a class="btn" href="tel:+33677775366">Réserver · 06 77 77 53 66</a>
         <a class="btn clair" href="mailto:lolanieto4@gmail.com">E-mail</a>
       </div>
+      <details class="carte" style="margin-top:6px"><summary style="cursor:pointer;font-weight:500">🇬🇧 English version · Wedding rates</summary>
+          <p class="intro" style="font-size:13px;margin-top:6px">Tap the image to enlarge it.</p>
+          <a href="img/lola-tarifs-en.jpg" target="_blank"><img src="img/lola-tarifs-en.jpg" alt="Lola NT, professional makeup artist: wedding rates in English" loading="lazy" style="width:100%;border-radius:10px;margin-top:8px"></a>
+        </details>
     </div>
   </section>
 
